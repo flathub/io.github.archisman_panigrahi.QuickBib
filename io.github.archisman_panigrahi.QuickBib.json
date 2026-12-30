@@ -50,8 +50,8 @@
         },
         {
           "type": "file",
-          "url": "https://files.pythonhosted.org/packages/78/2b/c1548617d1178e9ef78d4d0e066ed69d2fabd930b37c6b6fe3bfe586ac1e/doi2bib3-1.8.1-py3-none-any.whl",
-          "sha256": "e7fc1dd96d5d469280fc3f39354fdcc2f6f2a66dd01454927b00dd7c60e6df64"
+          "url": "https://files.pythonhosted.org/packages/b2/da/138f9699d76a7af4b76601d8a3d749164cca3d0bb62c7d78b80b566c210e/doi2bib3-1.8.5-py3-none-any.whl",
+          "sha256": "4904057c5c79e2519f898e15be80d2f3e121d1ab2744f1eca0fa19d29fd02546"
         },
         {
           "type": "file",
@@ -87,7 +87,7 @@
         {
           "type": "git",
           "url": "https://github.com/archisman-panigrahi/QuickBib.git",
-          "commit": "6728a48df9ee895b95ac4a835965346e3574dc0f"
+          "commit": "4aec9f5e3adaa0347d76e53f9b63807414cc553a"
         }
       ]
     }
